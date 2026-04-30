@@ -1,0 +1,16 @@
+Baseline run:
+
+25.36user 0.80system 0:26.16elapsed 99%CPU (0avgtext+0avgdata 460672maxresident)k
+13768inputs+40512outputs (0major+114834minor)pagefaults 0swaps
+
+First iteration:
+
+- Made the function blurImage. This collects blurIteration and the loops at the end into a single function for every blur size.
+  This saves 1 function Calls and 3 loops.
+- I also beleive this takes greater advantage of cache functionality, as the red, green and blue value are stored together. Now we alter them all before moving on to the NeXT pixel
+
+8.68user 0.76system 0:08.78elapsed 107%CPU (0avgtext+0avgdata 460672maxresident)k
+0inputs+40512outputs (0major+114835minor)pagefaults 0swaps
+
+Second iteration:
+
